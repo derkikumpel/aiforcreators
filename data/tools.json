@@ -13,7 +13,7 @@
       "brand-voice"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182182/creator-ai-tools/jasperai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757822/creator-ai-tools/jasperai.png"
   },
   {
     "name": "Copy.ai",
@@ -29,7 +29,7 @@
       "short-form"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182187/creator-ai-tools/copyai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757827/creator-ai-tools/copyai.png"
   },
   {
     "name": "Writesonic",
@@ -77,7 +77,7 @@
       "blogging"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182200/creator-ai-tools/rytr.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757840/creator-ai-tools/rytr.png"
   },
   {
     "name": "Peppertype.ai",
@@ -93,7 +93,7 @@
       "copywriting"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182205/creator-ai-tools/peppertype-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757844/creator-ai-tools/peppertype-ai.png"
   },
   {
     "name": "ContentBot",
@@ -141,7 +141,7 @@
       "research"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182219/creator-ai-tools/frase.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757858/creator-ai-tools/frase.png"
   },
   {
     "name": "Kuki Chatbot",
@@ -157,7 +157,7 @@
       "engagement"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182226/creator-ai-tools/kuki-chatbot.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757863/creator-ai-tools/kuki-chatbot.png"
   },
   {
     "name": "CopyDash",
@@ -258,7 +258,7 @@
       "efficiency"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182278/creator-ai-tools/text-blaze.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757915/creator-ai-tools/text-blaze.png"
   },
   {
     "name": "ContentBot",
@@ -326,7 +326,7 @@
       "training"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182291/creator-ai-tools/scribe.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757928/creator-ai-tools/scribe.png"
   },
   {
     "name": "Kuki Chatbot",
@@ -360,7 +360,7 @@
       "blogging"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182301/creator-ai-tools/snazzy-ai.png"
+    "screenshot": "assets/placeholder.png"
   },
   {
     "name": "CopyMonkey",
@@ -411,7 +411,7 @@
       "analytics"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182310/creator-ai-tools/textio.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757942/creator-ai-tools/textio.png"
   },
   {
     "name": "AI Writer",
@@ -462,7 +462,7 @@
       "AI tool"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1796557257/creator-ai-tools/textgears.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757964/creator-ai-tools/textgears.png"
   },
   {
     "name": "Scribbr",
@@ -511,7 +511,7 @@
       "optimization"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182325/creator-ai-tools/scribe-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797757970/creator-ai-tools/scribe-ai.png"
   },
   {
     "name": "HyperWrite",
@@ -623,7 +623,7 @@
       "productivity"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182367/creator-ai-tools/peppertype.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758009/creator-ai-tools/peppertype.png"
   },
   {
     "name": "INK Editor",
@@ -655,7 +655,7 @@
       "productivity"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182402/creator-ai-tools/grammarly.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758044/creator-ai-tools/grammarly.png"
   },
   {
     "name": "QuillBot",
@@ -687,7 +687,7 @@
       "productivity"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182406/creator-ai-tools/sudowrite.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758048/creator-ai-tools/sudowrite.png"
   },
   {
     "name": "ContentBot",
@@ -755,7 +755,7 @@
       "SEO"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182425/creator-ai-tools/snazzyai.png"
+    "screenshot": "assets/placeholder.png"
   },
   {
     "name": "CopyDash",
@@ -857,7 +857,7 @@
       "writing"
     ],
     "category": "content creation",
-    "screenshot": "assets/placeholder.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758096/creator-ai-tools/writesphere.png"
   },
   {
     "name": "CopyMatic",
@@ -891,7 +891,7 @@
       "automation"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182486/creator-ai-tools/contenthero.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758101/creator-ai-tools/contenthero.png"
   },
   {
     "name": "Narrative Generator",
@@ -976,7 +976,7 @@
       "creativity"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182531/creator-ai-tools/adcreativeai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758146/creator-ai-tools/adcreativeai.png"
   },
   {
     "name": "Phrasee",
@@ -993,7 +993,7 @@
       "branding"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182536/creator-ai-tools/phrasee.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758152/creator-ai-tools/phrasee.png"
   },
   {
     "name": "Writerly",
@@ -1044,7 +1044,7 @@
       "user-friendly"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182550/creator-ai-tools/zyro-ai-content-generator.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758165/creator-ai-tools/zyro-ai-content-generator.png"
   },
   {
     "name": "AISEO",
@@ -1061,7 +1061,7 @@
       "marketing"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182556/creator-ai-tools/aiseo.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758169/creator-ai-tools/aiseo.png"
   },
   {
     "name": "GrowthBar",
@@ -1095,7 +1095,7 @@
       "content generation"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182561/creator-ai-tools/komo.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758174/creator-ai-tools/komo.png"
   },
   {
     "name": "Simplified",
@@ -1112,7 +1112,7 @@
       "Social Media"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1796557471/creator-ai-tools/simplified.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758179/creator-ai-tools/simplified.png"
   },
   {
     "name": "LongShot AI",
@@ -1146,7 +1146,7 @@
       "SEO"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182575/creator-ai-tools/copy-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758188/creator-ai-tools/copy-ai.png"
   },
   {
     "name": "Copy.ai",
@@ -1163,7 +1163,7 @@
       "collaboration"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182579/creator-ai-tools/copy-ai-v2.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758192/creator-ai-tools/copy-ai-v2.png"
   },
   {
     "name": "ChatGPT",
@@ -1197,7 +1197,7 @@
       "productivity"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182584/creator-ai-tools/outwrite.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758197/creator-ai-tools/outwrite.png"
   },
   {
     "name": "ContentBot",
@@ -1231,7 +1231,7 @@
       "efficiency"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182594/creator-ai-tools/scalenut.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758206/creator-ai-tools/scalenut.png"
   },
   {
     "name": "Writer",
@@ -1248,7 +1248,7 @@
       "marketing"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182598/creator-ai-tools/writer-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758211/creator-ai-tools/writer-ai.png"
   },
   {
     "name": "Textmetrics",
@@ -1265,7 +1265,7 @@
       "analytics"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182603/creator-ai-tools/textmetrics.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758215/creator-ai-tools/textmetrics.png"
   },
   {
     "name": "Narrato",
@@ -1332,7 +1332,7 @@
       "automation"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1796557517/creator-ai-tools/scribbl.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758263/creator-ai-tools/scribbl.png"
   },
   {
     "name": "Kuki",
@@ -1397,7 +1397,7 @@
       "automation"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182623/creator-ai-tools/writecream.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758273/creator-ai-tools/writecream.png"
   },
   {
     "name": "Kettle",
@@ -1414,7 +1414,7 @@
       "automation"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182627/creator-ai-tools/kettle.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758277/creator-ai-tools/kettle.png"
   },
   {
     "name": "ScribeSense",
@@ -1448,7 +1448,7 @@
       "automation"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182635/creator-ai-tools/narrative-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758285/creator-ai-tools/narrative-ai.png"
   },
   {
     "name": "Textual",
@@ -1465,7 +1465,7 @@
       "productivity"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182639/creator-ai-tools/textual.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758289/creator-ai-tools/textual.png"
   },
   {
     "name": "WordHero",
@@ -1499,7 +1499,7 @@
       "writing assistant"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182644/creator-ai-tools/compose-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758294/creator-ai-tools/compose-ai.png"
   },
   {
     "name": "Text Metrics",
@@ -1515,7 +1515,7 @@
       "marketing"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1796557552/creator-ai-tools/text-metrics.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758298/creator-ai-tools/text-metrics.png"
   },
   {
     "name": "Writefull",
@@ -1531,7 +1531,7 @@
       "editing"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182653/creator-ai-tools/writefull.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758303/creator-ai-tools/writefull.png"
   },
   {
     "name": "ContentReel",
@@ -1597,7 +1597,7 @@
       "marketing"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182659/creator-ai-tools/shakespeare-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758309/creator-ai-tools/shakespeare-ai.png"
   },
   {
     "name": "Anytext",
@@ -1648,7 +1648,7 @@
       "Analytics"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182675/creator-ai-tools/buzzsumo.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758323/creator-ai-tools/buzzsumo.png"
   },
   {
     "name": "ContentFly",
@@ -1682,7 +1682,7 @@
       "efficiency"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1796557587/creator-ai-tools/scribbl-ai.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758331/creator-ai-tools/scribbl-ai.png"
   },
   {
     "name": "TextBlaze",
@@ -1699,7 +1699,7 @@
       "writing"
     ],
     "category": "copywriting",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182688/creator-ai-tools/textblaze.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758336/creator-ai-tools/textblaze.png"
   },
   {
     "name": "Scribble AI",
@@ -1748,7 +1748,7 @@
       "article writing"
     ],
     "category": "content creation",
-    "screenshot": "assets/placeholder.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758371/creator-ai-tools/texta.png"
   },
   {
     "name": "Penji",
@@ -1812,7 +1812,7 @@
       "distribution"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182788/creator-ai-tools/storychief.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758439/creator-ai-tools/storychief.png"
   },
   {
     "name": "ScribeUp",
@@ -1946,7 +1946,7 @@
       "copywriting"
     ],
     "category": "content creation",
-    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797182819/creator-ai-tools/kreator.png"
+    "screenshot": "https://res.cloudinary.com/djd5dgqor/image/upload/v1797758471/creator-ai-tools/kreator.png"
   },
   {
     "name": "Writeship",
